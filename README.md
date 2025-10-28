@@ -1,6 +1,6 @@
 # 📝 To-Do List App (React.js)
 
-A simple and elegant To-Do List web application built using **React.js**.  
+A To-Do List web application built using **React.js**.  
 This app allows users to **create**, **delete**, and **mark tasks as completed** — providing a clean and interactive task management experience.
 
 ---
@@ -21,11 +21,4 @@ This app allows users to **create**, **delete**, and **mark tasks as completed**
 - **Styling:** CSS  
 - **State Management:** useState, useEffect  
 - **Storage:** Local Storage (Browser)
-
----# todo-list
-# todo-list
-# todo-list
-# todo-list
-# todo-list
-# todo-list
-# todo-list
+---
